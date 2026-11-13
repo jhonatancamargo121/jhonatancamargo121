@@ -1,6 +1,6 @@
 ## Olá, eu sou o Jhonatan Camargo 👋
 
-Engenheiro de software. Construo sistemas de ponta a ponta: agentes de IA que atendem pelo WhatsApp, CRMs, plataformas multi-tenant com segurança no banco de dados e a infraestrutura onde tudo isso roda.
+Construo sistemas de ponta a ponta: agentes de IA que atendem pelo WhatsApp, CRMs, plataformas multi-tenant com segurança no banco de dados e a infraestrutura onde tudo isso roda.
 
 ### Projetos em destaque
 
