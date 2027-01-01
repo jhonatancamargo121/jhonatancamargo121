@@ -22,15 +22,10 @@ Construo sistemas de ponta a ponta: agentes de IA que atendem pelo WhatsApp, CRM
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [agente-matriculas-ia](https://github.com/jhonatancamargo121/agente-matriculas-ia) | Agente de matrículas no WhatsApp com RAG local, RLS e LGPD | Django · pgvector · Procrastinate |
-| [atendente-clinica-ia](https://github.com/jhonatancamargo121/atendente-clinica-ia) | Atendente de clínica: exames, preços, agenda e Kommo | TypeScript · Express · React |
-| [agente-vendas-whatsapp](https://github.com/jhonatancamargo121/agente-vendas-whatsapp) | Agente de vendas que agenda visita ao estande | TypeScript · Groq · Supabase |
-| [natela-crm](https://github.com/jhonatancamargo121/natela-crm) | CRM e gestão de projetos sobre o Taiga, sem fork | Django · Taiga · RabbitMQ |
-| [crm-cobranca-loteamento](https://github.com/jhonatancamargo121/crm-cobranca-loteamento) | Carteira, encargos, CNAB e régua de cobrança | Next.js · Prisma |
-| [cobranca-honorarios-whatsapp](https://github.com/jhonatancamargo121/cobranca-honorarios-whatsapp) | Cobrança de honorários com aprovação humana | Next.js · Conta Azul |
-| [natela-juridico](https://github.com/jhonatancamargo121/natela-juridico) | Gestão jurídica multi-tenant com RLS | Java 21 · Spring Boot 4 |
-| [obracalc](https://github.com/jhonatancamargo121/obracalc) | SaaS de viabilidade de obras | Node.js · InfinitePay |
-| [natela-pdf](https://github.com/jhonatancamargo121/natela-pdf) | Ferramentas de PDF no próprio servidor + IA jurídica | Python · FastAPI |
+| [jhonatan-tech-museum](https://github.com/jhonatancamargo121/jhonatan-tech-museum) | The Tech Museum — portfólio interativo | Next.js · TypeScript |
+| [jhonatan-portfolio-pessoal](https://github.com/jhonatancamargo121/jhonatan-portfolio-pessoal) | Portfólio pessoal: site cinematográfico com vídeo na rolagem | HTML · CSS · JS |
+
+> 💼 Também desenvolvo agentes de IA no WhatsApp, CRMs e plataformas multi-tenant para clientes — esses repositórios são privados. Veja abaixo os bots e automações públicos.
 
 ### 🤖 Bots e automações
 
@@ -48,6 +43,8 @@ Construo sistemas de ponta a ponta: agentes de IA que atendem pelo WhatsApp, CRM
 | Projeto | O que é | Stack |
 |---|---|---|
 | [aula-de-cyber-da-DIO](https://github.com/jhonatancamargo121/aula-de-cyber-da-DIO) | Ataque de força bruta com Medusa em laboratório isolado (desafio DIO) | Kali Linux · Medusa · Python |
+| [caluladora-de-conversao](https://github.com/jhonatancamargo121/caluladora-de-conversao) | Calculadora de conversões em Portugol (estudo de lógica) | Portugol |
+| [dia-de-sorte](https://github.com/jhonatancamargo121/dia-de-sorte) | Frase da sorte pelo dia do aniversário, em Portugol | Portugol |
 
 ---
 
